@@ -1,0 +1,4 @@
+WebSocket server listening on: 127.0.0.1:9001
+Received command: echo 'Hello from websocat!'
+
+Sending response: Hello from websocat!
